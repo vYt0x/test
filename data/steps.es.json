@@ -1,0 +1,466 @@
+[
+  {
+    "id": 1,
+    "code": "142",
+    "title": "Bienvenido a Sillans-la-Cascade",
+    "theme": "Bienvenida y pacto de respeto",
+    "challengeName": "El pacto de Tuff",
+    "mascotText": "¡Bienvenido, joven guardián! Soy Tuff. Instálate: te presento Sillans-la-Cascade en un vídeo, luego sellamos nuestro pacto antes de partir a la aventura.",
+    "content": "Mira el vídeo de presentación (o sáltalo), luego acepta el pacto de Tuff para comenzar el recorrido.",
+    "questType": "pact",
+    "question": "Bienvenido a Sillans-la-Cascade",
+    "video": {
+      "src": "assets/videos/sillans-motion-design_sans_app.mp4",
+      "poster": "",
+      "skipText": "Saltar el vídeo",
+      "errorMessage": "El vídeo no se puede mostrar en este momento. Puedes continuar hacia las reglas del recorrido."
+    },
+    "introText": "Sillans-la-Cascade es magnífico, pero frágil. Para protegerlo, acepta las reglas del recorrido.",
+    "rules": [
+      {
+        "id": "no_swimming",
+        "title": "No bañarse",
+        "text": "No me baño en la cascada ni en las zonas prohibidas.",
+        "icon": "noswim"
+      },
+      {
+        "id": "stay_on_path",
+        "title": "Permanecer en el camino",
+        "text": "Permanezco en los senderos para proteger las orillas, las plantas y las rocas frágiles.",
+        "icon": "path"
+      },
+      {
+        "id": "respect_nature",
+        "title": "Respetar la fauna y la flora",
+        "text": "Observo las flores, las plantas y los animales sin tocarlos, cogerlos ni molestarlos.",
+        "icon": "leaf"
+      },
+      {
+        "id": "no_waste",
+        "title": "No dejar residuos",
+        "text": "Guardo mis residuos conmigo o los deposito en una papelera.",
+        "icon": "trash"
+      },
+      {
+        "id": "quiet",
+        "title": "Respetar la calma del lugar",
+        "text": "Limito el ruido para respetar a los visitantes, los habitantes y los animales.",
+        "icon": "sound"
+      },
+      {
+        "id": "respect_village",
+        "title": "Respetar el pueblo",
+        "text": "Recuerdo que Sillans-la-Cascade es también un pueblo habitado, no solo un lugar turístico.",
+        "icon": "house"
+      }
+    ],
+    "acceptanceText": "Acepto el pacto de Tuff y me comprometo a respetar el sitio.",
+    "disabledButtonText": "Acepta el pacto para comenzar",
+    "nextButtonText": "Comenzar la aventura",
+    "successMessage": "¡Gracias! Gracias a vosotros, la aventura puede comenzar con respeto hacia el sitio. ¡Mantén los ojos abiertos, escucha la naturaleza… y sígueme!",
+    "rewardMessage": "¡Firmaste el pacto de Tuff. Ganas tus primeras piedras!",
+    "badge": "Protecteur en devenir",
+    "caillouxReward": 5,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 2,
+    "code": "253",
+    "title": "La memoria de Tuff",
+    "theme": "Geología — El nacimiento del tuf",
+    "mascotText": "¡Estas rocas son mi familia: las rocas tuf! He olvidado cómo nací… ¡Ayúdame a recordar el orden de mi nacimiento!",
+    "content": "Coloca los pasos en el orden correcto para reconstituir el nacimiento del tuf.",
+    "questType": "rebuild",
+    "question": "El nacimiento de Tuff",
+    "rebuildSlots": [
+      {
+        "label": "El agua fluye",
+        "effect": "water"
+      },
+      {
+        "label": "El calcario se deposita",
+        "effect": "calcite"
+      },
+      {
+        "label": "El musgo y las plantas sirven de soporte",
+        "effect": "moss"
+      },
+      {
+        "label": "El tiempo pasa",
+        "effect": "time"
+      },
+      {
+        "label": "El tuf se forma",
+        "effect": "form"
+      }
+    ],
+    "rebuildTraps": [
+      {
+        "label": "Una mano toca el tuf",
+        "message": "¡Ay! El tuf es frágil. Hay que observarlo sin tocarlo."
+      },
+      {
+        "label": "Un paso fuera del sendero",
+        "message": "¡Cuidado! Salir del camino puede dañar los musgos y las rocas en formación."
+      },
+      {
+        "label": "Un residuo cae al agua",
+        "message": "El agua debe permanecer limpia para preservar el equilibrio del sitio."
+      }
+    ],
+    "successMessage": "¡Gracias! El tuf nace lentamente gracias al agua, la caliza y el tiempo. Roca frágil: se observa sin tocar.",
+    "rewardMessage": "Ahora conoces la historia de Tuff. Al observar sin tocar, proteges a su familia y ayudas al sitio a seguir vivo.",
+    "badge": "Mémoire de Tuff retrouvée",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 3,
+    "code": "364",
+    "title": "Panorama",
+    "theme": "Observación y biodiversidad",
+    "mascotText": "¡Una pequeña prueba de observación! Aquí tienes una imagen en blanco y negro: adivina el color de las flores. Mira a tu alrededor, la naturaleza te susurrará la respuesta.",
+    "content": "Observa la imagen… y el paisaje a tu alrededor. ¿De qué color son las flores?",
+    "questType": "observe",
+    "question": "Observa bien la imagen… y mira a tu alrededor. ¿Cuál es el color de las flores?",
+    "grayscaleImage": "assets/img/panorama/Image-fleur-etape-3-nb.webp",
+    "colorImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "fallbackImage": "assets/img/panorama/panorama-fleurs.svg",
+    "correctAnswer": "Violeta",
+    "choices": [
+      "Violeta",
+      "Amarillo",
+      "Blanco",
+      "Rosa"
+    ],
+    "successImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "successMessage": "¡Bravo! Las flores no son solo decorativas: atraen a los insectos y dan vida al sitio. Se observan sin cogerlas.",
+    "rewardMessage": "Te tomaste el tiempo de observar el paisaje. Tuff sabe que avanzas con los ojos bien abiertos.",
+    "badge": "Œil du panorama",
+    "caillouxReward": 20,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 4,
+    "code": "475",
+    "title": "La espera ante el puente",
+    "theme": "Óptica del agua — El laboratorio de Tuff",
+    "mascotText": "¿Por qué el agua de la cascada es tan azul? ¡Ponte la bata: vamos a fabricar ese azul en el laboratorio! Atención, ¡una mala dosis y todo explota!",
+    "content": "Dosifica la luz, la caliza y la profundidad para recrear el azul de la cascada.",
+    "questType": "lab",
+    "question": "Recrea el azul de la cascada",
+    "elements": {
+      "sunlight": {
+        "label": "Luz solar",
+        "icon": "☀️",
+        "targetRange": [
+          60,
+          80
+        ]
+      },
+      "limestone": {
+        "label": "Partículas de caliza",
+        "icon": "⚪",
+        "targetRange": [
+          40,
+          60
+        ]
+      },
+      "depth": {
+        "label": "Profundidad del agua",
+        "icon": "🌊",
+        "targetRange": [
+          65,
+          85
+        ]
+      }
+    },
+    "successMessage": "¡Bravo! El azul de la cascada nace del equilibrio entre la luz, la caliza y la profundidad. Sin magia: solo la naturaleza, a preservar.",
+    "failMessages": [
+      "Vaya… creo que la receta no salió bien…",
+      "¡Demasiada caliza! ¡Recomencemos antes de que todo explote!",
+      "Ay… todavía no es el hermoso color de la cascada…",
+      "¡Sin pánico! En ciencia, tenemos derecho a intentarlo varias veces."
+    ],
+    "rewardMessage": "¡Encontraste la fórmula correcta! Tuff está orgulloso de ti.",
+    "badge": "Apprenti chimiste de la cascade",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 5,
+    "code": "586",
+    "title": "Los habitantes invisibles",
+    "theme": "Biodiversidad y observación",
+    "mascotText": "Sillans-la-Cascade alberga una biodiversidad secreta. Criaturas nocturnas, ranas musicales, mariposas acrobáticas…",
+    "content": "Coloca los nombres de los animales en el crucigrama.",
+    "questType": "crossword",
+    "videoSrc": "assets/videos/video-etape-5.mp4",
+    "crossword": {
+      "gridRows": 9,
+      "gridCols": 9,
+      "words": [
+        {
+          "id": "machaon",
+          "word": "MACHAON",
+          "row": 0,
+          "col": 6,
+          "dir": "V",
+          "num": 1,
+          "label": "Mariposa",
+          "image": "assets/img/Faune/Papillon.webp",
+          "fact": "El macaón es una de las mariposas más grandes de Francia. Sus alas amarillas cruzadas de negro y sus colas azules lo convierten en una joya de la garriga provenzal.",
+          "clue": "Gran mariposa con largas colas azules"
+        },
+        {
+          "id": "oreillard",
+          "word": "OREILLARD",
+          "row": 1,
+          "col": 0,
+          "dir": "H",
+          "num": 2,
+          "label": "Murciélago",
+          "image": "assets/img/Faune/Oreillard-gris-chauve-souris.webp",
+          "fact": "¡El orejudo gris tiene orejas tan largas como su cuerpo! Cazador nocturno silencioso, persigue insectos sobre los arroyos y setos de Sillans.",
+          "clue": "Murciélago nocturno con orejas enormes"
+        },
+        {
+          "id": "rainette",
+          "word": "RAINETTE",
+          "row": 1,
+          "col": 1,
+          "dir": "V",
+          "num": 3,
+          "label": "Ranita",
+          "image": "assets/img/Faune/Grenouille.webp",
+          "fact": "La ranita meridional trepa por los juncos gracias a sus ventosas. ¡Su poderoso canto marca el ritmo de las noches de verano en Provenza y se escucha a cientos de metros!",
+          "clue": "Ranita que canta fuerte en las noches de verano"
+        },
+        {
+          "id": "cincle",
+          "word": "CINCLE",
+          "row": 2,
+          "col": 3,
+          "dir": "H",
+          "num": 4,
+          "label": "Pájaro",
+          "image": null,
+          "fact": "¡El mirlo acuático es el único pájaro cantor del mundo que puede caminar bajo el agua! Se zambulle para atrapar larvas en el lecho rocoso: el ave emblema de las cascadas francesas.",
+          "clue": "El único pájaro cantor que camina bajo el agua"
+        }
+      ]
+    },
+    "successMessage": "¡Bravo, conoces los habitantes secretos de Sillans! Murciélago, ranita, macaón, mirlo acuático… protégelos respetando su hábitat.",
+    "badge": "Naturaliste en herbe",
+    "caillouxReward": 20,
+    "caillouxBonus": 5
+  },
+  {
+    "id": 6,
+    "code": "627",
+    "title": "El Bresque",
+    "theme": "Ecosistema del río",
+    "challengeName": "El Bresque vivo",
+    "mascotText": "El Bresque es una verdadera casa viva: cada habitante tiene su lugar. ¡Ayúdame a recolocarlos en el sitio correcto!",
+    "content": "Cada habitante del Bresque tiene su lugar. Vuelve a colocarlos en el sitio correcto.",
+    "questType": "ecosystem",
+    "question": "El Bresque vivo",
+    "zones": [
+      {
+        "id": "trees",
+        "label": "Vegetación y árboles",
+        "icon": "🌳"
+      },
+      {
+        "id": "banks",
+        "label": "Orillas",
+        "icon": "🪨"
+      },
+      {
+        "id": "surface",
+        "label": "Superficie del agua",
+        "icon": "💧"
+      },
+      {
+        "id": "underwater",
+        "label": "Bajo el agua",
+        "icon": "🌊"
+      }
+    ],
+    "elements": [
+      {
+        "name": "Rana",
+        "icon": "🐸",
+        "zone": "banks",
+        "success": "¡Bien hecho! La rana vive entre la tierra y el agua. Necesita orillas tranquilas para esconderse, alimentarse y reproducirse.",
+        "wrong": "¡Casi! A la rana le gusta el agua, pero vive principalmente en las orillas."
+      },
+      {
+        "name": "Araña de agua",
+        "icon": "🕷️",
+        "zone": "surface",
+        "success": "¡Exacto! Las arañas de agua permanecen en la superficie. Gracias a sus largas patas, se deslizan sobre el agua sin hundirse.",
+        "wrong": "¡No del todo! Las arañas de agua se quedan en la superficie — no nadan como los peces."
+      },
+      {
+        "name": "Peces",
+        "icon": "🐟",
+        "zone": "underwater",
+        "success": "¡Perfecto! Los peces viven bajo el agua y dependen de un río equilibrado y de buena calidad.",
+        "wrong": "¡Inténtalo de nuevo! Los peces viven bajo el agua."
+      },
+      {
+        "name": "Raíces",
+        "icon": "🌿",
+        "zone": "banks",
+        "success": "¡Buena idea! Las raíces sujetan la orilla y evitan que la tierra se desmorone.",
+        "wrong": "¡Inténtalo de nuevo! Las raíces ayudan principalmente a mantener las orillas."
+      },
+      {
+        "name": "Plantas de orilla",
+        "icon": "🌱",
+        "zone": "banks",
+        "success": "¡Sí! Las plantas protegen las orillas y ofrecen refugio a muchas pequeñas especies.",
+        "wrong": "¡Casi! Las plantas de orilla crecen en las orillas, al borde del agua."
+      },
+      {
+        "name": "Aves",
+        "icon": "🐦",
+        "zone": "trees",
+        "success": "¡Muy bien! Los árboles y la vegetación ofrecen a las aves lugares para posarse, esconderse y encontrar alimento.",
+        "wrong": "¡No del todo! Las aves prefieren la vegetación y los árboles."
+      }
+    ],
+    "finalMission": {
+      "intro": "El Bresque recupera su equilibrio… pero atención, ¡un residuo ha caído cerca del agua y las orillas están debilitadas! Ayúdame a proteger a los habitantes del río.",
+      "actions": [
+        {
+          "id": "trash",
+          "label": "Retirar el residuo",
+          "icon": "🍾",
+          "done": "¡Gracias! Los residuos pueden perturbar a los animales y contaminar su hábitat."
+        },
+        {
+          "id": "herbs",
+          "label": "Preservar las hierbas de orilla",
+          "icon": "🌾",
+          "done": "Las hierbas de orilla protegen a las pequeñas especies y limitan la erosión."
+        },
+        {
+          "id": "calm",
+          "label": "Calmar la superficie del agua",
+          "icon": "💧",
+          "done": "Una superficie tranquila permite a las arañas de agua seguir moviéndose."
+        }
+      ]
+    },
+    "successMessage": "¡Bravo! Un río vivo son orillas, plantas y animales que dependen unos de otros. Permanece en el camino y no dejes ningún residuo.",
+    "rewardMessage": "¡El Bresque vuelve a estar en equilibrio. Tuff está orgulloso de vosotros!",
+    "badge": "Gardien de la Bresque",
+    "caillouxReward": 30,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 7,
+    "code": "738",
+    "title": "Estación / Vuelta al pueblo",
+    "theme": "Las huellas del pueblo",
+    "challengeName": "Las huellas del pueblo",
+    "mascotText": "¡De vuelta al pueblo! Él también esconde rastros de su historia. Ve a buscar las huellas: encuentra al menos 2 de 4.",
+    "content": "Encuentra al menos 2 huellas de 4 (código QR o código del panel) para terminar la aventura.",
+    "questType": "village",
+    "question": "Las huellas del pueblo",
+    "requiredStamps": 2,
+    "stamps": [
+      {
+        "id": "pierre",
+        "name": "La huella de la piedra",
+        "icon": "🪨",
+        "qrValue": "SILLANS-PIERRE-241",
+        "manualCode": "241",
+        "success": "¡Huella de la piedra desbloqueada! Las piedras del pueblo cuentan parte de su historia. Muros, callejuelas y fachadas recuerdan que Sillans-la-Cascade también tiene un patrimonio construido que observar."
+      },
+      {
+        "id": "eau",
+        "name": "La huella del agua",
+        "icon": "💧",
+        "qrValue": "SILLANS-EAU-583",
+        "manualCode": "583",
+        "success": "¡Huella del agua desbloqueada! El agua da forma al paisaje de Sillans-la-Cascade. Del Bresque a la cascada, forma parte de la identidad natural del pueblo."
+      },
+      {
+        "id": "couleurs",
+        "name": "La huella de los colores",
+        "icon": "🎨",
+        "qrValue": "SILLANS-COULEURS-726",
+        "manualCode": "726",
+        "success": "¡Huella de los colores desbloqueada! Los colores del pueblo se esconden en las fachadas, los postigos, las flores y los pequeños detalles. Le dan a Sillans su ambiente provenzal."
+      },
+      {
+        "id": "vie",
+        "name": "La huella de la vida del pueblo",
+        "icon": "🏘️",
+        "qrValue": "SILLANS-VIE-409",
+        "manualCode": "409",
+        "success": "¡Huella de la vida desbloqueada! Sillans-la-Cascade no es solo un lugar de paso. Es también un pueblo habitado, con sus comercios, sus habitantes y sus espacios de vida que respetar."
+      }
+    ],
+    "rewards": {
+      "completion": {
+        "requiredStamps": 2,
+        "stones": 30,
+        "badge": "Explorateur du village",
+        "message": "¡Bravo! Encontraste suficientes huellas para validar la última etapa. Si quieres, sigue explorando el pueblo para completar todo el cuaderno de Tuff."
+      },
+      "fullCompletion": {
+        "requiredStamps": 4,
+        "bonusStones": 15,
+        "badge": "Ambassadeur de Sillans",
+        "message": "¡Increíble! Encontraste todas las huellas del pueblo. Ahora conoces Sillans-la-Cascade de otra manera: por su naturaleza, su agua, sus piedras, sus colores y su vida local."
+      }
+    },
+    "finalActionsIntro": "El Bresque y el sendero, hecho… ¿y si embelleciéramos un poco el pueblo? Gasta tus piedras para darle vida.",
+    "finalActions": [
+      {
+        "id": "flowers",
+        "name": "Plantar flores en una calle",
+        "icon": "🌸",
+        "cost": 10,
+        "message": "Un poco de color para hacer el pueblo aún más vivo."
+      },
+      {
+        "id": "wall",
+        "name": "Restaurar un muro",
+        "icon": "🧱",
+        "cost": 15,
+        "message": "Preservar el patrimonio es guardar un rastro de la historia."
+      },
+      {
+        "id": "bresque",
+        "name": "Proteger el Bresque",
+        "icon": "🐸",
+        "cost": 20,
+        "message": "La naturaleza alrededor del pueblo también merece ser protegida."
+      },
+      {
+        "id": "clean",
+        "name": "Limpiar una plaza",
+        "icon": "🧹",
+        "cost": 10,
+        "message": "Un pueblo limpio es más agradable para los visitantes y los habitantes."
+      },
+      {
+        "id": "lights",
+        "name": "Encender las ventanas",
+        "icon": "🪟",
+        "cost": 15,
+        "message": "El pueblo es también un lugar de vida, no solo un decorado."
+      }
+    ],
+    "successMessage": "¡Bravo, terminaste la aventura con Tuff! Descubriste la cascada, el tuf, el Bresque y ahora las huellas del pueblo. Visitar un lugar no es solo mirarlo: es también comprender su historia, respetar a sus habitantes, preservar su naturaleza y tomarse el tiempo de observar lo que nos rodea.",
+    "mascotFinal": "¡Gracias por haber explorado Sillans-la-Cascade conmigo! La cascada atrae las miradas, pero el pueblo también merece ser observado. Continúa tu paseo, respeta los lugares y mantén los ojos abiertos: los pequeños detalles cuentan a menudo las historias más hermosas.",
+    "badge": "Explorateur du village",
+    "caillouxReward": 0,
+    "caillouxBonus": 0
+  }
+]

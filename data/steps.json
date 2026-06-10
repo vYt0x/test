@@ -1,0 +1,466 @@
+[
+  {
+    "id": 1,
+    "code": "142",
+    "title": "Bienvenue à Sillans-la-Cascade",
+    "theme": "Accueil & pacte de respect",
+    "challengeName": "Le pacte de Tuff",
+    "mascotText": "Bienvenue, jeune gardien ! Je suis Tuff. Installe-toi : je te présente Sillans-la-Cascade en vidéo, puis on scelle notre pacte avant de partir à l'aventure.",
+    "content": "Regarde la vidéo de présentation (ou passe-la), puis accepte le pacte de Tuff pour commencer le parcours.",
+    "questType": "pact",
+    "question": "Bienvenue à Sillans-la-Cascade",
+    "video": {
+      "src": "assets/videos/sillans-motion-design_sans_app.mp4",
+      "poster": "",
+      "skipText": "Passer la vidéo",
+      "errorMessage": "La vidéo ne peut pas être affichée pour le moment. Vous pouvez continuer vers les règles du parcours."
+    },
+    "introText": "Sillans-la-Cascade est magnifique, mais fragile. Pour la protéger, accepte les règles du parcours.",
+    "rules": [
+      {
+        "id": "no_swimming",
+        "title": "Ne pas se baigner",
+        "text": "Je ne me baigne pas dans la cascade ni dans les zones interdites.",
+        "icon": "noswim"
+      },
+      {
+        "id": "stay_on_path",
+        "title": "Rester sur le chemin",
+        "text": "Je reste sur les sentiers pour protéger les berges, les plantes et les roches fragiles.",
+        "icon": "path"
+      },
+      {
+        "id": "respect_nature",
+        "title": "Respecter la faune et la flore",
+        "text": "Je regarde les fleurs, les plantes et les animaux sans les toucher, les cueillir ou les déranger.",
+        "icon": "leaf"
+      },
+      {
+        "id": "no_waste",
+        "title": "Ne laisser aucun déchet",
+        "text": "Je garde mes déchets avec moi ou je les jette dans une poubelle.",
+        "icon": "trash"
+      },
+      {
+        "id": "quiet",
+        "title": "Respecter le calme du lieu",
+        "text": "Je limite le bruit pour respecter les visiteurs, les habitants et les animaux.",
+        "icon": "sound"
+      },
+      {
+        "id": "respect_village",
+        "title": "Respecter le village",
+        "text": "Je me souviens que Sillans-la-Cascade est aussi un village habité, pas seulement un lieu touristique.",
+        "icon": "house"
+      }
+    ],
+    "acceptanceText": "J'accepte le pacte de Tuff et je m'engage à respecter le site.",
+    "disabledButtonText": "Accepte le pacte pour commencer",
+    "nextButtonText": "Commencer l'aventure",
+    "successMessage": "Merci ! Grâce à vous, l'aventure peut commencer dans le respect du site. Ouvrez l'œil, écoutez la nature… et suivez-moi !",
+    "rewardMessage": "Vous avez signé le pacte de Tuff. Vous gagnez vos premiers cailloux !",
+    "badge": "Protecteur en devenir",
+    "caillouxReward": 5,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 2,
+    "code": "253",
+    "title": "La mémoire de Tuff",
+    "theme": "Géologie — La naissance du tuf",
+    "mascotText": "Ces roches, c'est ma famille : les tufs. J'ai oublié comment je suis né… Aide-moi à retrouver l'ordre de ma naissance !",
+    "content": "Replace les étapes dans le bon ordre pour reconstituer la naissance du tuf.",
+    "questType": "rebuild",
+    "question": "La naissance de Tuff",
+    "rebuildSlots": [
+      {
+        "label": "L'eau circule",
+        "effect": "water"
+      },
+      {
+        "label": "Le calcaire se dépose",
+        "effect": "calcite"
+      },
+      {
+        "label": "La mousse et les végétaux servent de support",
+        "effect": "moss"
+      },
+      {
+        "label": "Le temps passe",
+        "effect": "time"
+      },
+      {
+        "label": "Le tuf se forme",
+        "effect": "form"
+      }
+    ],
+    "rebuildTraps": [
+      {
+        "label": "Une main touche le tuf",
+        "message": "Aïe ! Le tuf est fragile. Il faut l'observer sans le toucher."
+      },
+      {
+        "label": "Un pas sort du sentier",
+        "message": "Attention ! Sortir du chemin peut abîmer les mousses et les roches en formation."
+      },
+      {
+        "label": "Un déchet tombe dans l'eau",
+        "message": "L'eau doit rester propre pour préserver l'équilibre du site."
+      }
+    ],
+    "successMessage": "Merci ! Le tuf naît lentement grâce à l'eau, au calcaire et au temps. Roche fragile : on l'observe sans la toucher.",
+    "rewardMessage": "Tu connais maintenant l'histoire de Tuff. En observant sans toucher, tu protèges sa famille et tu aides le site à rester vivant.",
+    "badge": "Mémoire de Tuff retrouvée",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 3,
+    "code": "364",
+    "title": "Panorama",
+    "theme": "Observation & biodiversité",
+    "mascotText": "Petit test d'observation ! Voici une image en noir et blanc : devine la couleur des fleurs. Regarde autour de toi, la nature te souffle la réponse.",
+    "content": "Observe l'image… et le paysage autour de toi. Quelle couleur ont les fleurs ?",
+    "questType": "observe",
+    "question": "Observe bien l'image… et regarde autour de toi. Quelle est la couleur des fleurs ?",
+    "grayscaleImage": "assets/img/panorama/Image-fleur-etape-3-nb.webp",
+    "colorImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "fallbackImage": "assets/img/panorama/panorama-fleurs.svg",
+    "correctAnswer": "Violet",
+    "choices": [
+      "Violet",
+      "Jaune",
+      "Blanc",
+      "Rose"
+    ],
+    "successImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "successMessage": "Bravo ! Les fleurs ne sont pas que décoratives : elles attirent les insectes et font vivre le site. On les observe sans les cueillir.",
+    "rewardMessage": "Tu as pris le temps d'observer le paysage. Grâce à toi, Tuff sait que tu avances les yeux grands ouverts.",
+    "badge": "Œil du panorama",
+    "caillouxReward": 20,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 4,
+    "code": "475",
+    "title": "L'attente devant la passerelle",
+    "theme": "Optique de l'eau — Le labo de Tuff",
+    "mascotText": "Pourquoi l'eau de la cascade est-elle si bleue ? Enfile ta blouse : on va fabriquer ce bleu au labo. Attention, un mauvais dosage et tout explose !",
+    "content": "Dose la lumière, le calcaire et la profondeur pour recréer le bleu de la cascade.",
+    "questType": "lab",
+    "question": "Recrée le bleu de la cascade",
+    "elements": {
+      "sunlight": {
+        "label": "Lumière du soleil",
+        "icon": "☀️",
+        "targetRange": [
+          60,
+          80
+        ]
+      },
+      "limestone": {
+        "label": "Particules de calcaire",
+        "icon": "⚪",
+        "targetRange": [
+          40,
+          60
+        ]
+      },
+      "depth": {
+        "label": "Profondeur de l'eau",
+        "icon": "🌊",
+        "targetRange": [
+          65,
+          85
+        ]
+      }
+    },
+    "successMessage": "Bravo ! Le bleu de la cascade naît de l'équilibre entre lumière, calcaire et profondeur. Pas de magie : juste la nature, à préserver.",
+    "failMessages": [
+      "Oups… je crois qu'on a un peu raté la recette…",
+      "Trop de calcaire ! On recommence avant que tout explose !",
+      "Aïe… ce n'est pas encore la belle couleur de la cascade…",
+      "Pas de panique ! En science, on a le droit d'essayer plusieurs fois."
+    ],
+    "rewardMessage": "Tu as trouvé la bonne formule ! Tuff est fier de toi.",
+    "badge": "Apprenti chimiste de la cascade",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 5,
+    "code": "586",
+    "title": "Les habitants invisibles",
+    "theme": "Biodiversité & observation",
+    "mascotText": "Sillans-la-Cascade abrite une biodiversité secrète ! Des créatures nocturnes, des grenouilles musicales, des papillons acrobates…",
+    "content": "Place les noms des animaux dans la grille de mots croisés.",
+    "questType": "crossword",
+    "videoSrc": "assets/videos/video-etape-5.mp4",
+    "crossword": {
+      "gridRows": 9,
+      "gridCols": 9,
+      "words": [
+        {
+          "id": "machaon",
+          "word": "MACHAON",
+          "row": 0,
+          "col": 6,
+          "dir": "V",
+          "num": 1,
+          "label": "Papillon",
+          "image": "assets/img/Faune/Papillon.webp",
+          "fact": "Le Machaon — Grand porte-queue — est l'un des plus grands papillons de France. Ses ailes jaunes barrées de noir et ses queues bleutées en font un bijou de la garrigue provençale.",
+          "clue": "Grand papillon aux longues queues bleutées"
+        },
+        {
+          "id": "oreillard",
+          "word": "OREILLARD",
+          "row": 1,
+          "col": 0,
+          "dir": "H",
+          "num": 2,
+          "label": "Chauve-souris",
+          "image": "assets/img/Faune/Oreillard-gris-chauve-souris.webp",
+          "fact": "L'Oreillard gris a des oreilles aussi longues que son corps ! Chasseur nocturne silencieux, il traque les insectes au-dessus des ruisseaux et des haies de Sillans.",
+          "clue": "Chauve-souris aux immenses oreilles nocturne"
+        },
+        {
+          "id": "rainette",
+          "word": "RAINETTE",
+          "row": 1,
+          "col": 1,
+          "dir": "V",
+          "num": 3,
+          "label": "Grenouille",
+          "image": "assets/img/Faune/Grenouille.webp",
+          "fact": "La Rainette méridionale grimpe aux roseaux grâce à ses ventouses. Son chant puissant rythme les nuits d'été en Provence et s'entend à plusieurs centaines de mètres !",
+          "clue": "Grenouille musicienne des nuits provençales"
+        },
+        {
+          "id": "cincle",
+          "word": "CINCLE",
+          "row": 2,
+          "col": 3,
+          "dir": "H",
+          "num": 4,
+          "label": "Oiseau",
+          "image": null,
+          "fact": "Le Cincle plongeur est le seul oiseau chanteur au monde capable de marcher sous l'eau. Il plonge pour attraper des larves sur le fond rocheux. L'oiseau-symbole des cascades de France !",
+          "clue": "Seul oiseau chanteur qui marche sous l'eau"
+        }
+      ]
+    },
+    "successMessage": "Bravo, tu connais les habitants secrets de Sillans ! Oreillard, Rainette, Machaon, Cincle… protège-les en respectant leur habitat.",
+    "badge": "Naturaliste en herbe",
+    "caillouxReward": 20,
+    "caillouxBonus": 5
+  },
+  {
+    "id": 6,
+    "code": "627",
+    "title": "La Bresque",
+    "theme": "Écosystème de la rivière",
+    "challengeName": "La Bresque vivante",
+    "mascotText": "La Bresque est une vraie maison vivante : chaque habitant y a sa place. Aide-moi à les replacer au bon endroit !",
+    "content": "Chaque habitant de la Bresque a sa place. Replace-les au bon endroit.",
+    "questType": "ecosystem",
+    "question": "La Bresque vivante",
+    "zones": [
+      {
+        "id": "trees",
+        "label": "Végétation & arbres",
+        "icon": "🌳"
+      },
+      {
+        "id": "banks",
+        "label": "Berges",
+        "icon": "🪨"
+      },
+      {
+        "id": "surface",
+        "label": "Surface de l'eau",
+        "icon": "💧"
+      },
+      {
+        "id": "underwater",
+        "label": "Sous l'eau",
+        "icon": "🌊"
+      }
+    ],
+    "elements": [
+      {
+        "name": "Grenouille",
+        "icon": "🐸",
+        "zone": "banks",
+        "success": "Bien joué ! La grenouille vit entre la terre et l'eau. Elle a besoin de berges calmes pour se cacher, se nourrir et se reproduire.",
+        "wrong": "Presque ! La grenouille aime l'eau, mais elle vit surtout sur les berges."
+      },
+      {
+        "name": "Araignées d'eau",
+        "icon": "🕷️",
+        "zone": "surface",
+        "success": "Exact ! Les araignées d'eau restent à la surface. Grâce à leurs longues pattes, elles glissent sur l'eau sans couler.",
+        "wrong": "Pas tout à fait ! Les araignées d'eau restent à la surface, elles ne nagent pas comme des poissons."
+      },
+      {
+        "name": "Poissons",
+        "icon": "🐟",
+        "zone": "underwater",
+        "success": "Parfait ! Les poissons vivent sous l'eau et dépendent d'une rivière équilibrée et d'une eau de bonne qualité.",
+        "wrong": "Essaie encore ! Les poissons vivent sous l'eau."
+      },
+      {
+        "name": "Racines",
+        "icon": "🌿",
+        "zone": "banks",
+        "success": "Bonne idée ! Les racines tiennent la berge et empêchent la terre de s'effriter.",
+        "wrong": "Essaie encore ! Les racines aident surtout à maintenir les berges."
+      },
+      {
+        "name": "Plantes de berge",
+        "icon": "🌱",
+        "zone": "banks",
+        "success": "Oui ! Les plantes protègent les berges et offrent des abris à de nombreuses petites espèces.",
+        "wrong": "Presque ! Les plantes de berge poussent sur les berges, au bord de l'eau."
+      },
+      {
+        "name": "Oiseaux",
+        "icon": "🐦",
+        "zone": "trees",
+        "success": "Très bien ! Les arbres et la végétation offrent aux oiseaux des lieux pour se poser, se cacher et trouver de la nourriture.",
+        "wrong": "Pas tout à fait ! Les oiseaux préfèrent la végétation et les arbres."
+      }
+    ],
+    "finalMission": {
+      "intro": "La Bresque retrouve son équilibre… mais attention, un déchet est tombé près de l'eau et les berges sont fragilisées ! Aide-moi à protéger les habitants de la rivière.",
+      "actions": [
+        {
+          "id": "trash",
+          "label": "Retirer le déchet",
+          "icon": "🍾",
+          "done": "Merci ! Les déchets peuvent perturber les animaux et salir leur habitat."
+        },
+        {
+          "id": "herbs",
+          "label": "Préserver les herbes de berge",
+          "icon": "🌾",
+          "done": "Les herbes de berge protègent les petites espèces et limitent l'érosion."
+        },
+        {
+          "id": "calm",
+          "label": "Calmer la surface de l'eau",
+          "icon": "💧",
+          "done": "Une surface calme permet aux araignées d'eau de continuer à se déplacer."
+        }
+      ]
+    },
+    "successMessage": "Bravo ! Une rivière vivante, c'est des berges, des plantes et des animaux qui dépendent les uns des autres. Reste sur le chemin et ne laisse aucun déchet.",
+    "rewardMessage": "La Bresque est de nouveau en équilibre. Tuff est fier de vous !",
+    "badge": "Gardien de la Bresque",
+    "caillouxReward": 30,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 7,
+    "code": "738",
+    "title": "Gare / Retour au village",
+    "theme": "Les empreintes du village",
+    "challengeName": "Les empreintes du village",
+    "mascotText": "Retour au village ! Lui aussi cache des traces de son histoire. Pars à la recherche des empreintes : trouves-en au moins 2 sur 4.",
+    "content": "Trouve au moins 2 empreintes sur 4 (QR code ou code du panneau) pour terminer l'aventure.",
+    "questType": "village",
+    "question": "Les empreintes du village",
+    "requiredStamps": 2,
+    "stamps": [
+      {
+        "id": "pierre",
+        "name": "L'empreinte de la pierre",
+        "icon": "🪨",
+        "qrValue": "SILLANS-PIERRE-241",
+        "manualCode": "241",
+        "success": "Empreinte de la pierre débloquée ! Les pierres du village racontent une partie de son histoire. Murs, ruelles et façades rappellent que Sillans-la-Cascade possède aussi un patrimoine construit à observer."
+      },
+      {
+        "id": "eau",
+        "name": "L'empreinte de l'eau",
+        "icon": "💧",
+        "qrValue": "SILLANS-EAU-583",
+        "manualCode": "583",
+        "success": "Empreinte de l'eau débloquée ! L'eau façonne le paysage de Sillans-la-Cascade. De la Bresque à la cascade, elle fait partie de l'identité naturelle du village."
+      },
+      {
+        "id": "couleurs",
+        "name": "L'empreinte des couleurs",
+        "icon": "🎨",
+        "qrValue": "SILLANS-COULEURS-726",
+        "manualCode": "726",
+        "success": "Empreinte des couleurs débloquée ! Les couleurs du village se cachent dans les façades, les volets, les fleurs et les petits détails. Elles donnent à Sillans son ambiance provençale."
+      },
+      {
+        "id": "vie",
+        "name": "L'empreinte de la vie du village",
+        "icon": "🏘️",
+        "qrValue": "SILLANS-VIE-409",
+        "manualCode": "409",
+        "success": "Empreinte de la vie débloquée ! Sillans-la-Cascade n'est pas seulement un lieu de passage. C'est aussi un village habité, avec ses commerces, ses habitants et ses espaces de vie à respecter."
+      }
+    ],
+    "rewards": {
+      "completion": {
+        "requiredStamps": 2,
+        "stones": 30,
+        "badge": "Explorateur du village",
+        "message": "Bravo ! Vous avez trouvé assez d'empreintes pour valider la dernière étape. Si vous voulez, continuez à explorer le village pour compléter tout le carnet de Tuff."
+      },
+      "fullCompletion": {
+        "requiredStamps": 4,
+        "bonusStones": 15,
+        "badge": "Ambassadeur de Sillans",
+        "message": "Incroyable ! Vous avez retrouvé toutes les empreintes du village. Vous connaissez maintenant Sillans-la-Cascade autrement : par sa nature, son eau, ses pierres, ses couleurs et sa vie locale."
+      }
+    },
+    "finalActionsIntro": "La Bresque et le sentier, c'est fait… et si on embellissait un peu le village ? Dépense tes cailloux pour lui redonner des couleurs.",
+    "finalActions": [
+      {
+        "id": "flowers",
+        "name": "Fleurir une ruelle",
+        "icon": "🌸",
+        "cost": 10,
+        "message": "Un peu de couleur pour rendre le village encore plus vivant."
+      },
+      {
+        "id": "wall",
+        "name": "Restaurer un mur",
+        "icon": "🧱",
+        "cost": 15,
+        "message": "Préserver le patrimoine, c'est garder une trace de l'histoire."
+      },
+      {
+        "id": "bresque",
+        "name": "Protéger la Bresque",
+        "icon": "🐸",
+        "cost": 20,
+        "message": "La nature autour du village mérite aussi d'être protégée."
+      },
+      {
+        "id": "clean",
+        "name": "Nettoyer une place",
+        "icon": "🧹",
+        "cost": 10,
+        "message": "Un village propre est plus agréable pour les visiteurs comme pour les habitants."
+      },
+      {
+        "id": "lights",
+        "name": "Allumer les fenêtres",
+        "icon": "🪟",
+        "cost": 15,
+        "message": "Le village est aussi un lieu de vie, pas seulement un décor."
+      }
+    ],
+    "successMessage": "Bravo, vous avez terminé l'aventure avec Tuff ! Vous avez découvert la cascade, le tuf, la Bresque et maintenant les empreintes du village. Visiter un lieu, ce n'est pas seulement le regarder : c'est aussi comprendre son histoire, respecter ses habitants, préserver sa nature et prendre le temps d'observer ce qui nous entoure.",
+    "mascotFinal": "Merci d'avoir exploré Sillans-la-Cascade avec moi ! La cascade attire les regards, mais le village aussi mérite qu'on l'observe. Continuez votre balade, respectez les lieux, et gardez l'œil ouvert : les petits détails racontent souvent les plus belles histoires.",
+    "badge": "Explorateur du village",
+    "caillouxReward": 0,
+    "caillouxBonus": 0
+  }
+]

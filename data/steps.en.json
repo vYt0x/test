@@ -1,0 +1,466 @@
+[
+  {
+    "id": 1,
+    "code": "142",
+    "title": "Welcome to Sillans-la-Cascade",
+    "theme": "Welcome & respect pact",
+    "challengeName": "Tuff's pact",
+    "mascotText": "Welcome, young guardian! I am Tuff. Settle in: I will introduce Sillans-la-Cascade in a video, then we'll seal our pact before heading off on the adventure.",
+    "content": "Watch the introduction video (or skip it), then accept Tuff's pact to begin the trail.",
+    "questType": "pact",
+    "question": "Welcome to Sillans-la-Cascade",
+    "video": {
+      "src": "assets/videos/sillans-motion-design_sans_app.mp4",
+      "poster": "",
+      "skipText": "Skip the video",
+      "errorMessage": "The video cannot be displayed at this time. You can continue to the trail rules."
+    },
+    "introText": "Sillans-la-Cascade is magnificent, but fragile. To protect it, accept the trail rules.",
+    "rules": [
+      {
+        "id": "no_swimming",
+        "title": "Do not swim",
+        "text": "I do not swim in the waterfall or in forbidden areas.",
+        "icon": "noswim"
+      },
+      {
+        "id": "stay_on_path",
+        "title": "Stay on the path",
+        "text": "I stay on marked trails to protect the banks, plants and fragile rocks.",
+        "icon": "path"
+      },
+      {
+        "id": "respect_nature",
+        "title": "Respect wildlife and plants",
+        "text": "I look at flowers, plants and animals without touching, picking or disturbing them.",
+        "icon": "leaf"
+      },
+      {
+        "id": "no_waste",
+        "title": "Leave no waste",
+        "text": "I keep my waste with me or place it in a bin.",
+        "icon": "trash"
+      },
+      {
+        "id": "quiet",
+        "title": "Respect the peace of the place",
+        "text": "I keep noise down to respect visitors, residents and animals.",
+        "icon": "sound"
+      },
+      {
+        "id": "respect_village",
+        "title": "Respect the village",
+        "text": "I remember that Sillans-la-Cascade is also an inhabited village, not just a tourist attraction.",
+        "icon": "house"
+      }
+    ],
+    "acceptanceText": "I accept Tuff's pact and commit to respecting the site.",
+    "disabledButtonText": "Accept the pact to begin",
+    "nextButtonText": "Start the adventure",
+    "successMessage": "Thank you! Thanks to you, the adventure can begin in respect of the site. Keep your eyes open, listen to nature… and follow me!",
+    "rewardMessage": "You signed Tuff's pact. You earn your first stones!",
+    "badge": "Protecteur en devenir",
+    "caillouxReward": 5,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 2,
+    "code": "253",
+    "title": "Tuff's memory",
+    "theme": "Geology — The birth of tuf",
+    "mascotText": "These rocks are my family: the tuf rocks. I've forgotten how I was born… Help me remember the order of my birth!",
+    "content": "Put the steps back in the right order to reconstruct the birth of tuf.",
+    "questType": "rebuild",
+    "question": "The birth of Tuff",
+    "rebuildSlots": [
+      {
+        "label": "Water flows",
+        "effect": "water"
+      },
+      {
+        "label": "Limestone deposits",
+        "effect": "calcite"
+      },
+      {
+        "label": "Moss and plants serve as a support",
+        "effect": "moss"
+      },
+      {
+        "label": "Time passes",
+        "effect": "time"
+      },
+      {
+        "label": "Tuf forms",
+        "effect": "form"
+      }
+    ],
+    "rebuildTraps": [
+      {
+        "label": "A hand touches the tuf",
+        "message": "Ouch! Tuf is fragile. You must observe it without touching."
+      },
+      {
+        "label": "A step off the path",
+        "message": "Careful! Leaving the path can damage the mosses and rocks in formation."
+      },
+      {
+        "label": "A piece of litter falls in the water",
+        "message": "The water must stay clean to preserve the balance of the site."
+      }
+    ],
+    "successMessage": "Thanks! Tuf is born slowly through water, limestone and time. Fragile rock: observe it without touching.",
+    "rewardMessage": "You now know Tuff's story. By observing without touching, you protect his family and help the site stay alive.",
+    "badge": "Mémoire de Tuff retrouvée",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 3,
+    "code": "364",
+    "title": "Panorama",
+    "theme": "Observation & biodiversity",
+    "mascotText": "A little observation test! Here is a black-and-white image: guess the colour of the flowers. Look around you — nature will whisper the answer.",
+    "content": "Observe the image… and the landscape around you. What colour are the flowers?",
+    "questType": "observe",
+    "question": "Look carefully at the image… and look around you. What colour are the flowers?",
+    "grayscaleImage": "assets/img/panorama/Image-fleur-etape-3-nb.webp",
+    "colorImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "fallbackImage": "assets/img/panorama/panorama-fleurs.svg",
+    "correctAnswer": "Violet",
+    "choices": [
+      "Violet",
+      "Yellow",
+      "White",
+      "Pink"
+    ],
+    "successImage": "assets/img/panorama/Image-fleur-etape-3.webp",
+    "successMessage": "Well done! Flowers are not just decorative: they attract insects and bring the site to life. Observe them without picking.",
+    "rewardMessage": "You took the time to observe the landscape. Tuff knows you are exploring with wide-open eyes.",
+    "badge": "Œil du panorama",
+    "caillouxReward": 20,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 4,
+    "code": "475",
+    "title": "Waiting by the bridge",
+    "theme": "Water optics — Tuff's lab",
+    "mascotText": "Why is the waterfall water so blue? Put on your lab coat: we are going to make that blue in the lab. Watch out — a wrong dose and everything explodes!",
+    "content": "Adjust the light, limestone and depth to recreate the blue of the waterfall.",
+    "questType": "lab",
+    "question": "Recreate the blue of the waterfall",
+    "elements": {
+      "sunlight": {
+        "label": "Sunlight",
+        "icon": "☀️",
+        "targetRange": [
+          60,
+          80
+        ]
+      },
+      "limestone": {
+        "label": "Limestone particles",
+        "icon": "⚪",
+        "targetRange": [
+          40,
+          60
+        ]
+      },
+      "depth": {
+        "label": "Water depth",
+        "icon": "🌊",
+        "targetRange": [
+          65,
+          85
+        ]
+      }
+    },
+    "successMessage": "Well done! The waterfall's blue is born from the balance between light, limestone and depth. No magic — just nature, to be preserved.",
+    "failMessages": [
+      "Oops… I think we got the recipe a bit wrong…",
+      "Too much limestone! Let's start over before everything explodes!",
+      "Ouch… that's not quite the waterfall's colour yet…",
+      "Don't panic! In science, we're allowed to try several times."
+    ],
+    "rewardMessage": "You found the right formula! Tuff is proud of you.",
+    "badge": "Apprenti chimiste de la cascade",
+    "caillouxReward": 25,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 5,
+    "code": "586",
+    "title": "The invisible inhabitants",
+    "theme": "Biodiversity & observation",
+    "mascotText": "Sillans-la-Cascade is home to secret wildlife! Nocturnal creatures, musical frogs, acrobatic butterflies…",
+    "content": "Place the animal names in the crossword grid.",
+    "questType": "crossword",
+    "videoSrc": "assets/videos/video-etape-5.mp4",
+    "crossword": {
+      "gridRows": 9,
+      "gridCols": 9,
+      "words": [
+        {
+          "id": "machaon",
+          "word": "MACHAON",
+          "row": 0,
+          "col": 6,
+          "dir": "V",
+          "num": 1,
+          "label": "Butterfly",
+          "image": "assets/img/Faune/Papillon.webp",
+          "fact": "The Swallowtail is one of France's largest butterflies. Its yellow and black wings with blue tails make it a jewel of the Provençal garrigue.",
+          "clue": "Large butterfly with long blue tails"
+        },
+        {
+          "id": "oreillard",
+          "word": "OREILLARD",
+          "row": 1,
+          "col": 0,
+          "dir": "H",
+          "num": 2,
+          "label": "Bat",
+          "image": "assets/img/Faune/Oreillard-gris-chauve-souris.webp",
+          "fact": "The Grey long-eared bat has ears as long as its own body! A silent nocturnal hunter, it chases insects above streams and hedgerows around Sillans.",
+          "clue": "Nocturnal bat with ears as long as its body"
+        },
+        {
+          "id": "rainette",
+          "word": "RAINETTE",
+          "row": 1,
+          "col": 1,
+          "dir": "V",
+          "num": 3,
+          "label": "Tree frog",
+          "image": "assets/img/Faune/Grenouille.webp",
+          "fact": "The Mediterranean tree frog climbs reeds using its adhesive toe pads. Its powerful call sets the rhythm of Provence summer nights and carries hundreds of metres!",
+          "clue": "Tree frog that sings loudly on summer nights"
+        },
+        {
+          "id": "cincle",
+          "word": "CINCLE",
+          "row": 2,
+          "col": 3,
+          "dir": "H",
+          "num": 4,
+          "label": "Dipper",
+          "image": null,
+          "fact": "The White-throated dipper is the only songbird in the world that can walk underwater! It dives for insect larvae on rocky riverbeds — the emblematic bird of French waterfalls.",
+          "clue": "The only songbird that walks underwater"
+        }
+      ]
+    },
+    "successMessage": "Well done — you know the secret inhabitants of Sillans! Bat, tree frog, swallowtail, dipper… protect them by respecting their habitat.",
+    "badge": "Naturaliste en herbe",
+    "caillouxReward": 20,
+    "caillouxBonus": 5
+  },
+  {
+    "id": 6,
+    "code": "627",
+    "title": "The Bresque",
+    "theme": "River ecosystem",
+    "challengeName": "The living Bresque",
+    "mascotText": "The Bresque is a true living home: every inhabitant has its place. Help me put them back in the right spot!",
+    "content": "Every inhabitant of the Bresque has its place. Put them back in the right spot.",
+    "questType": "ecosystem",
+    "question": "The living Bresque",
+    "zones": [
+      {
+        "id": "trees",
+        "label": "Vegetation & trees",
+        "icon": "🌳"
+      },
+      {
+        "id": "banks",
+        "label": "Banks",
+        "icon": "🪨"
+      },
+      {
+        "id": "surface",
+        "label": "Water surface",
+        "icon": "💧"
+      },
+      {
+        "id": "underwater",
+        "label": "Underwater",
+        "icon": "🌊"
+      }
+    ],
+    "elements": [
+      {
+        "name": "Frog",
+        "icon": "🐸",
+        "zone": "banks",
+        "success": "Well done! Frogs live between land and water. They need quiet banks to hide, feed and reproduce.",
+        "wrong": "Almost! Frogs like water, but they live mainly on the banks."
+      },
+      {
+        "name": "Water striders",
+        "icon": "🕷️",
+        "zone": "surface",
+        "success": "Correct! Water striders stay at the surface. Thanks to their long legs, they glide on the water without sinking.",
+        "wrong": "Not quite! Water striders stay at the surface — they don't swim like fish."
+      },
+      {
+        "name": "Fish",
+        "icon": "🐟",
+        "zone": "underwater",
+        "success": "Perfect! Fish live underwater and depend on a balanced river and good water quality.",
+        "wrong": "Try again! Fish live underwater."
+      },
+      {
+        "name": "Roots",
+        "icon": "🌿",
+        "zone": "banks",
+        "success": "Good idea! Roots hold the bank and prevent the earth from crumbling.",
+        "wrong": "Try again! Roots mainly help hold the banks."
+      },
+      {
+        "name": "Bank plants",
+        "icon": "🌱",
+        "zone": "banks",
+        "success": "Yes! Plants protect the banks and provide shelter for many small species.",
+        "wrong": "Almost! Bank plants grow on the banks, at the water's edge."
+      },
+      {
+        "name": "Birds",
+        "icon": "🐦",
+        "zone": "trees",
+        "success": "Very good! Trees and vegetation offer birds places to perch, hide and find food.",
+        "wrong": "Not quite! Birds prefer vegetation and trees."
+      }
+    ],
+    "finalMission": {
+      "intro": "The Bresque is regaining its balance… but watch out, a piece of litter has fallen near the water and the banks are weakened! Help me protect the river's inhabitants.",
+      "actions": [
+        {
+          "id": "trash",
+          "label": "Remove the litter",
+          "icon": "🍾",
+          "done": "Thank you! Litter can disturb animals and pollute their habitat."
+        },
+        {
+          "id": "herbs",
+          "label": "Preserve the bank grasses",
+          "icon": "🌾",
+          "done": "Bank grasses protect small species and limit erosion."
+        },
+        {
+          "id": "calm",
+          "label": "Calm the water surface",
+          "icon": "💧",
+          "done": "A calm surface lets water striders keep moving."
+        }
+      ]
+    },
+    "successMessage": "Well done! A living river means banks, plants and animals depending on each other. Stay on the path and leave no litter.",
+    "rewardMessage": "The Bresque is in balance again. Tuff is proud of you!",
+    "badge": "Gardien de la Bresque",
+    "caillouxReward": 30,
+    "caillouxBonus": 0
+  },
+  {
+    "id": 7,
+    "code": "738",
+    "title": "Station / Back to the village",
+    "theme": "Village imprints",
+    "challengeName": "The village imprints",
+    "mascotText": "Back to the village! It too hides traces of its history. Go looking for the imprints: find at least 2 out of 4.",
+    "content": "Find at least 2 imprints out of 4 (QR code or panel code) to complete the adventure.",
+    "questType": "village",
+    "question": "The village imprints",
+    "requiredStamps": 2,
+    "stamps": [
+      {
+        "id": "pierre",
+        "name": "The stone imprint",
+        "icon": "🪨",
+        "qrValue": "SILLANS-PIERRE-241",
+        "manualCode": "241",
+        "success": "Stone imprint unlocked! The village stones tell part of its history. Walls, lanes and façades remind us that Sillans-la-Cascade also has a built heritage worth observing."
+      },
+      {
+        "id": "eau",
+        "name": "The water imprint",
+        "icon": "💧",
+        "qrValue": "SILLANS-EAU-583",
+        "manualCode": "583",
+        "success": "Water imprint unlocked! Water shapes the landscape of Sillans-la-Cascade. From the Bresque to the waterfall, it is part of the natural identity of the village."
+      },
+      {
+        "id": "couleurs",
+        "name": "The colour imprint",
+        "icon": "🎨",
+        "qrValue": "SILLANS-COULEURS-726",
+        "manualCode": "726",
+        "success": "Colour imprint unlocked! The colours of the village hide in façades, shutters, flowers and small details. They give Sillans its Provençal atmosphere."
+      },
+      {
+        "id": "vie",
+        "name": "The village life imprint",
+        "icon": "🏘️",
+        "qrValue": "SILLANS-VIE-409",
+        "manualCode": "409",
+        "success": "Village life imprint unlocked! Sillans-la-Cascade is not just a place to pass through. It is also an inhabited village, with its shops, residents and living spaces to respect."
+      }
+    ],
+    "rewards": {
+      "completion": {
+        "requiredStamps": 2,
+        "stones": 30,
+        "badge": "Explorateur du village",
+        "message": "Well done! You found enough imprints to validate the last step. If you want, keep exploring the village to complete Tuff's whole notebook."
+      },
+      "fullCompletion": {
+        "requiredStamps": 4,
+        "bonusStones": 15,
+        "badge": "Ambassadeur de Sillans",
+        "message": "Incredible! You found all the village imprints. You now know Sillans-la-Cascade differently: through its nature, water, stones, colours and local life."
+      }
+    },
+    "finalActionsIntro": "The Bresque and the trail — done… what if we brightened up the village a little? Spend your stones to bring it back to life.",
+    "finalActions": [
+      {
+        "id": "flowers",
+        "name": "Plant flowers in a lane",
+        "icon": "🌸",
+        "cost": 10,
+        "message": "A little colour to make the village even more vibrant."
+      },
+      {
+        "id": "wall",
+        "name": "Restore a wall",
+        "icon": "🧱",
+        "cost": 15,
+        "message": "Preserving heritage means keeping a trace of history."
+      },
+      {
+        "id": "bresque",
+        "name": "Protect the Bresque",
+        "icon": "🐸",
+        "cost": 20,
+        "message": "The nature around the village also deserves protection."
+      },
+      {
+        "id": "clean",
+        "name": "Clean a square",
+        "icon": "🧹",
+        "cost": 10,
+        "message": "A clean village is more pleasant for visitors and residents alike."
+      },
+      {
+        "id": "lights",
+        "name": "Light up the windows",
+        "icon": "🪟",
+        "cost": 15,
+        "message": "The village is also a place of life, not just a backdrop."
+      }
+    ],
+    "successMessage": "Well done, you've finished the adventure with Tuff! You discovered the waterfall, the tuf, the Bresque and now the village imprints. Visiting a place isn't just looking at it: it's also understanding its history, respecting its inhabitants, preserving its nature and taking time to observe what surrounds us.",
+    "mascotFinal": "Thank you for exploring Sillans-la-Cascade with me! The waterfall attracts the eye, but the village also deserves to be observed. Continue your walk, respect the places, and keep your eyes open: small details often tell the most beautiful stories.",
+    "badge": "Explorateur du village",
+    "caillouxReward": 0,
+    "caillouxBonus": 0
+  }
+]

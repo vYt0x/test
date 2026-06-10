@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Gros plan de pervenches aux fleurs violettes">
+  <defs>
+    <linearGradient id="pvBgTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe07a"/>
+      <stop offset="100%" stop-color="#6fae45"/>
+    </linearGradient>
+    <linearGradient id="pvBgBot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a9a3a"/>
+      <stop offset="100%" stop-color="#3c7a2c"/>
+    </linearGradient>
+    <radialGradient id="pvPetal" cx="42%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#b39ae6"/>
+      <stop offset="55%" stop-color="#8e6fd6"/>
+      <stop offset="100%" stop-color="#6d4fc0"/>
+    </radialGradient>
+    <radialGradient id="pvThroat" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#eae6fb"/>
+      <stop offset="100%" stop-color="#c9bff0"/>
+    </radialGradient>
+    <!-- Une pervenche : 5 pétales en moulinet + gorge blanche -->
+    <g id="pvFlower">
+      <g>
+        <path d="M0,-58 C26,-58 40,-36 30,-12 C18,-18 -2,-18 -12,-10 C-20,-34 -22,-58 0,-58 Z" fill="url(#pvPetal)" transform="rotate(0)"/>
+        <path d="M0,-58 C26,-58 40,-36 30,-12 C18,-18 -2,-18 -12,-10 C-20,-34 -22,-58 0,-58 Z" fill="url(#pvPetal)" transform="rotate(72)"/>
+        <path d="M0,-58 C26,-58 40,-36 30,-12 C18,-18 -2,-18 -12,-10 C-20,-34 -22,-58 0,-58 Z" fill="url(#pvPetal)" transform="rotate(144)"/>
+        <path d="M0,-58 C26,-58 40,-36 30,-12 C18,-18 -2,-18 -12,-10 C-20,-34 -22,-58 0,-58 Z" fill="url(#pvPetal)" transform="rotate(216)"/>
+        <path d="M0,-58 C26,-58 40,-36 30,-12 C18,-18 -2,-18 -12,-10 C-20,-34 -22,-58 0,-58 Z" fill="url(#pvPetal)" transform="rotate(288)"/>
+      </g>
+      <polygon points="0,-16 15,-5 9,13 -9,13 -15,-5" fill="url(#pvThroat)"/>
+      <circle cx="0" cy="0" r="5.5" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="2.6" fill="#e6c43a"/>
+    </g>
+  </defs>
+
+  <!-- Feuillage de fond -->
+  <rect x="0" y="0" width="800" height="520" fill="url(#pvBgTop)"/>
+  <rect x="0" y="250" width="800" height="270" fill="url(#pvBgBot)"/>
+
+  <!-- Grandes feuilles floues (ambiance gros plan) -->
+  <g opacity="0.55">
+    <ellipse cx="120" cy="120" rx="150" ry="80" fill="#7cb84a" transform="rotate(-18 120 120)"/>
+    <ellipse cx="660" cy="150" rx="170" ry="90" fill="#5fa23a" transform="rotate(22 660 150)"/>
+    <ellipse cx="700" cy="430" rx="150" ry="90" fill="#4f8f30" transform="rotate(-12 700 430)"/>
+    <ellipse cx="90" cy="440" rx="140" ry="80" fill="#69ad40" transform="rotate(14 90 440)"/>
+  </g>
+  <!-- Brins d'herbe verticaux -->
+  <g stroke="#3f7a2a" stroke-width="4" stroke-linecap="round" opacity="0.5">
+    <path d="M40,520 C36,360 50,240 44,120" fill="none"/>
+    <path d="M70,520 C66,380 80,260 74,150" fill="none"/>
+    <path d="M760,520 C756,360 770,240 764,130" fill="none"/>
+  </g>
+  <!-- Feuilles nettes près des fleurs -->
+  <g fill="#4e9636">
+    <ellipse cx="430" cy="330" rx="60" ry="34" transform="rotate(18 430 330)"/>
+    <ellipse cx="250" cy="360" rx="52" ry="30" transform="rotate(-12 250 360)"/>
+    <ellipse cx="600" cy="350" rx="50" ry="30" transform="rotate(24 600 350)"/>
+  </g>
+
+  <!-- Pervenches violettes -->
+  <use href="#pvFlower" transform="translate(300,250) scale(1.15) rotate(-8)"/>
+  <use href="#pvFlower" transform="translate(545,300) scale(0.95) rotate(18)"/>
+  <use href="#pvFlower" transform="translate(150,330) scale(0.8) rotate(-22)"/>
+</svg>

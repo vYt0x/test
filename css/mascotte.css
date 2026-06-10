@@ -1,0 +1,171 @@
+/* =====================================================
+   MASCOTTE.CSS — Le vieux Tuf, styles & conteneurs
+   ===================================================== */
+
+/* ===== CONTENEUR PRINCIPAL ===== */
+.mascotte-stage {
+  position: relative;
+  display: inline-block;
+  user-select: none;
+  flex-shrink: 0; /* Ne se ratatine pas dans une bulle flex */
+}
+
+/* Enveloppe interne animée par GSAP (float, sway…) */
+.mascotte-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Chaque couche SVG empilée */
+.mp {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* ===== TAILLES PRÉDÉFINIES ===== */
+
+/* Héros (écran de chargement) */
+.mascotte-hero {
+  width: 220px;
+  height: 220px;
+}
+
+/* Moyen (intro, étapes) */
+.mascotte-medium {
+  width: 100px;
+  height: 100px;
+}
+
+/* Petit (bulles, navigation) */
+.mascotte-small {
+  width: 64px;
+  height: 64px;
+}
+
+/* ===== AVATAR TÊTE ROGNÉE (50px cercle) ===== */
+.mascot-avatar {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(145deg, #1D6617, #064204);
+  box-shadow: 0 2px 8px rgba(6, 66, 4, 0.3);
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* SVG rogné sur le visage */
+.mascot-avatar svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+/* ===== CONTENEUR BULLE MASCOTTE ===== */
+/* Remplace l'ancien .mascot-bubble */
+.mascot-bubble {
+  display: flex;
+  align-items: flex-end; /* aligne le bas des pieds avec le bas de la bulle */
+  gap: 0.8rem;
+  width: 100%;
+}
+
+/* Dans une bulle, la mascotte s'aligne avec le bas de la bulle de dialogue */
+.mascot-bubble .mascotte-stage {
+  flex-shrink: 0;
+  align-self: flex-end;
+}
+
+/* Taille confortable dans les bulles (plein corps visible) */
+.mascot-bubble .mascotte-small {
+  width: 72px;
+  height: 72px;
+}
+
+/* ===== ANIMATIONS CSS FALLBACK (sans GSAP) ===== */
+.mascotte-css-fallback .mascotte-inner {
+  animation: tuf-float-css 2.2s ease-in-out infinite;
+}
+
+.mascotte-css-fallback .mp-bras-droit {
+  animation: tuf-arm-css 3s ease-in-out infinite;
+  transform-origin: 87% 43%;
+}
+
+.mascotte-css-fallback .mp-cheveux-g {
+  animation: tuf-hair-g-css 2s ease-in-out infinite;
+  transform-origin: 28% 100%;
+}
+
+.mascotte-css-fallback .mp-cheveux-d {
+  animation: tuf-hair-d-css 2.4s ease-in-out infinite;
+  transform-origin: 72% 100%;
+}
+
+@keyframes tuf-float-css {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%       { transform: translateY(-8px) rotate(0.8deg); }
+}
+
+@keyframes tuf-arm-css {
+  0%, 100% { transform: rotate(0deg); }
+  50%       { transform: rotate(-8deg); }
+}
+
+@keyframes tuf-hair-g-css {
+  0%, 100% { transform: rotate(0deg); }
+  50%       { transform: rotate(-4deg); }
+}
+
+@keyframes tuf-hair-d-css {
+  0%, 100% { transform: rotate(0deg); }
+  50%       { transform: rotate(4deg); }
+}
+
+/* ===== ÉTAT CELEBRATE (flash vert) ===== */
+.mascotte-stage.celebrating .mascotte-inner::after {
+  content: '';
+  position: absolute;
+  inset: -10%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(121, 180, 38, 0.25) 0%, transparent 70%);
+  animation: tuf-celebrate-glow 0.6s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes tuf-celebrate-glow {
+  0%   { transform: scale(0.6); opacity: 0; }
+  50%  { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* ===== MASCOTTE HÉROS (écran de chargement) ===== */
+.mascotte-hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== BULLE MODALE CODE ===== */
+/* La mascotte dans la modale code est un peu plus petite pour ne pas prendre trop de place */
+.code-modal-sheet .mascot-bubble .mascotte-small {
+  width: 60px;
+  height: 60px;
+}
+
+/* ===== BULLE HÉROS INTRO ===== */
+/* La mascotte dans l'intro est légèrement plus grande pour l'impact visuel */
+.intro-container .mascot-bubble .mascotte-small {
+  width: 80px;
+  height: 80px;
+}
